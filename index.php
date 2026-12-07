@@ -1,5 +1,12 @@
 
-<?php
-// Redirect visitors to the login page.
-header("Location: login.php");
-exit;
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="0;url=login.php">
+    <title>Explore Grenada</title>
+</head>
+<body>
+    <p>Redirecting to Explore Grenada...</p>
+</body>
+</html>
