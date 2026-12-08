@@ -1,7 +1,8 @@
-
 <?php
-// Start the session to access the logged-in user's information.
+ob_start();
 session_start();
+require_once "db.php";
+
 
 // Check whether the user is logged in.
 if (!isset($_SESSION["user_id"])) {
