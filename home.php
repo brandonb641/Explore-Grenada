@@ -24,7 +24,7 @@ if (!isset($_SESSION["user_id"])) {
     <title>Home | Explore Grenada</title>
 
     <!-- Link the homepage to the website stylesheet. -->
-    <link rel="stylesheet" href="/Explore%20Grenada/css/style.css">
+   <link rel="stylesheet" href="/css/style.css">
 </head>
 
 <body>
