@@ -1,6 +1,6 @@
 
 <?php
-// Start a session to remember the logged-in user.
+
 session_start();
 
 // Connect to the Explore Grenada database.
