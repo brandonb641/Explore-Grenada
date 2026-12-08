@@ -1,7 +1,7 @@
-
 <?php
-// Start the session to check the visitor's login status.
+ob_start();
 session_start();
+require_once "db.php";
 
 // Only logged-in users can access the packages page.
 if (!isset($_SESSION["user_id"])) {
@@ -21,7 +21,7 @@ if (!isset($_SESSION["user_id"])) {
     <title>Packages & Contact | Explore Grenada</title>
 
     <!-- Connect the page to the website stylesheet. -->
-    <link rel="stylesheet" href="/Explore%20Grenada/css/style.css">
+    <link rel="stylesheet" href="/css/style.css">
 </head>
 
 <body>
