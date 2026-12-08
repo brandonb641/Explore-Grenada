@@ -1,7 +1,7 @@
-
 <?php
-// Start the session to access the user's login information.
+ob_start();
 session_start();
+require_once "db.php";
 
 // Protect this page from visitors who are not logged in.
 if (!isset($_SESSION["user_id"])) {
@@ -21,7 +21,7 @@ if (!isset($_SESSION["user_id"])) {
     <title>Destinations | Explore Grenada</title>
 
     <!-- Connect the page to the website stylesheet. -->
-    <link rel="stylesheet" href="/Explore%20Grenada/css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
