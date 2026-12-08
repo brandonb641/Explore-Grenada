@@ -1,10 +1,9 @@
-
 <?php
-
+ob_start();
 session_start();
 
-// Connect to the Explore Grenada database.
 require_once "db.php";
+
 
 // Store any login error message.
 $error = "";
