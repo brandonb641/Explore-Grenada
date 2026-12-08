@@ -1,7 +1,7 @@
-
 <?php
-// Start the session to check the visitor's login status.
+ob_start();
 session_start();
+require_once "db.php";
 
 // Make sure only logged-in users can view this page.
 if (!isset($_SESSION["user_id"])) {
