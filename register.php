@@ -1,7 +1,8 @@
-
 <?php
-// Start a session to manage the user's login information.
+ob_start();
 session_start();
+
+require_once "db.php";
 
 // Connect to the Explore Grenada database.
 require_once "db.php";
